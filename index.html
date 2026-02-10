@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Message pour Cyntiche ❤️</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            color: #333;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.9);
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+            text-align: center;
+            max-width: 450px;
+            width: 90%;
+            border: 1px solid #fff;
+            transition: all 0.5s ease;
+        }
+
+        h1 {
+            color: #d63384;
+            font-size: 2em;
+            margin-bottom: 20px;
+        }
+
+        .message-content {
+            font-size: 1.2em;
+            line-height: 1.6;
+            margin-bottom: 30px;
+            min-height: 100px;
+            color: #555;
+        }
+
+        .highlight {
+            color: #d63384;
+            font-weight: bold;
+        }
+
+        button {
+            background: linear-gradient(45deg, #ff416c, #ff4b2b);
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            font-size: 1.1em;
+            border-radius: 30px;
+            cursor: pointer;
+            transition: transform 0.2s, box-shadow 0.2s;
+            font-weight: bold;
+        }
+
+        button:hover {
+            transform: scale(1.05);
+            box-shadow: 0 5px 15px rgba(255, 75, 43, 0.4);
+        }
+
+        .hidden {
+            display: none;
+        }
+        
+        .romantic-icons {
+            font-size: 2em;
+            margin-top: 20px;
+            display: none;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card" id="card">
+        <h1 id="title">Surprise ! 🎁</h1>
+        
+        <div class="message-content" id="message">
+            Cyntiche, ne te fâche pas pour ce que tu vas apprendre...
+        </div>
+
+        <button id="actionButton" onclick="nextStep()">Clique ici</button>
+        
+        <div class="romantic-icons" id="icons">💖🌹✨</div>
+    </div>
+
+    <script>
+        let step = 0;
+
+        function nextStep() {
+            const message = document.getElementById('message');
+            const button = document.getElementById('actionButton');
+            const title = document.getElementById('title');
+            const icons = document.getElementById('icons');
+
+            step++;
+
+            if (step === 1) {
+                message.innerHTML = "Cyntiche, on s’est rencontré dans un <span class='highlight'>gbaka</span>, on a cheminé ensemble, et aujourd’hui, <span class='highlight'>on ne veut plus se séparer</span>.";
+                button.innerText = "Pour voir la suite...";
+            } 
+            else if (step === 2) {
+                message.innerHTML = "Je sais je fais beaucoup de conneries mais... <br><br>... <span class='highlight'>je t’aime, je t’aime de tout mon cœur</span>. ❤️";
+                button.innerText = "Lire la fin...";
+            }
+            else if (step === 3) {
+                title.innerText = "Une promesse ❤️";
+                message.innerHTML = "Stp, <span class='highlight'>arrêtons de nous disputer</span> et cultivons l'amour. Notre histoire est trop belle pour s'arrêter là.";
+                button.style.display = 'none'; // Cache le bouton à la fin
+                icons.style.display = 'block'; // Affiche les cœurs à la fin
+                
+                // Ajouter une petite animation finale
+                document.getElementById('card').style.background = "#fff0f3";
+            }
+        }
+    </script>
+
+</body>
+</html>
